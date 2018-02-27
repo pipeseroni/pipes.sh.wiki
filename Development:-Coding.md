@@ -17,3 +17,11 @@
   For instance, when adding a new options, you will need to add a new entry to all three files for the new option name and description.
 
   The change for `README.rst` should be brief as it only is for a glance, but it has to be updated.  As for the manpage, it must be updated thoroughly.
+
+* Tests using [Bats][]
+
+  * Write and update tests, see `test/README` for more information.
+  * You can add Travis CI to your fork.
+  * You can run `make test` to test locally.
+
+[Bats]: https://github.com/sstephenson/bats
