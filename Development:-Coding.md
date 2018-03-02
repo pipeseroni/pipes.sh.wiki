@@ -14,8 +14,6 @@
   * `pipes.sh`
   * `pipes.sh.6` (detailed)
 
-  For instance, when adding a new options, you will need to add a new entry to all three files for the new option name and description.
-
   The change for `README.rst` should be brief as it only is for a glance, but it has to be updated.  As for the manpage, it must be updated thoroughly.
 
 * Tests using [Bats][]
