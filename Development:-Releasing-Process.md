@@ -14,15 +14,11 @@
    1. Commit the HTML in `gh-pages` branch
    1. Push the branch
 
-1. Final steps, two ways to do:
+1. Tag release
 
-   * Tag and push
+   1. Use `git tag --annotate vX.Y.Z [commit]` with release note as message
+   1. Push the commit and tag
 
-     1. Tag version in format of `vX.Y.Z`
-     1. Push the commit and tag
-     1. Publish the release note
+1. Publish release note on GitHub
 
-   * Push and tag in Release
-
-     1. Push `master` branch
-     1. Publish the release note with new tag
+   The note should be the same as one in annotated tag, but in Markdown and with links to commits, issues, PRs, etc.
